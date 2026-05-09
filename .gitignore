@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android build outputs
+/app/build
+/app/release
+/app/src/main/assets/models
+/app/src/full/assets/models
+
+# Gradle
+.gradle/
+build/
