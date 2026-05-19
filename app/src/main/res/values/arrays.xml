@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="input_mode_entries">
+        <item>@string/pref_pinyin</item>
+        <item>@string/pref_wubi</item>
+        <item>@string/pref_english</item>
+    </string-array>
+    <string-array name="input_mode_values">
+        <item>pinyin</item>
+        <item>wubi</item>
+        <item>english</item>
+    </string-array>
+    <string-array name="keyboard_theme_entries">
+        <item>@string/theme_default</item>
+        <item>@string/theme_wallgray</item>
+        <item>@string/theme_orange</item>
+        <item>@string/theme_redplum</item>
+        <item>@string/theme_shacheng</item>
+        <item>@string/theme_globe</item>
+        <item>@string/theme_soymilk</item>
+        <item>@string/theme_chrysanthemum</item>
+        <item>@string/theme_qinhuangdao</item>
+        <item>@string/theme_bubblegum</item>
+        <item>@string/theme_pepsi</item>
+    </string-array>
+    <string-array name="keyboard_theme_values">
+        <item>default</item>
+        <item>wallgray</item>
+        <item>orange</item>
+        <item>redplum</item>
+        <item>shacheng</item>
+        <item>globe</item>
+        <item>soymilk</item>
+        <item>chrysanthemum</item>
+        <item>qinhuangdao</item>
+        <item>bubblegum</item>
+        <item>pepsi</item>
+    </string-array>
+    <string-array name="cloud_clipboard_interval_entries">
+        <item>1 秒</item>
+        <item>3 秒</item>
+        <item>5 秒</item>
+        <item>10 秒</item>
+        <item>60 秒</item>
+    </string-array>
+    <string-array name="cloud_clipboard_interval_values">
+        <item>1</item>
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>60</item>
+    </string-array>
+</resources>
